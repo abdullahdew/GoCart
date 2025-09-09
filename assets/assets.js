@@ -55,8 +55,8 @@ export const dummyStoreData = {
     updatedAt: "2025-09-04T09:04:44.273Z",
     user: {
         id: "user_31dOriXqC4TATvc0brIhlYbwwc5",
-        name: "Great Stack",
-        email: "user.greatstack@gmail.com",
+        name: "Abdullah dev",
+        email: "user.abdullahk@gmail.com",
         image: gs_logo,
     }
 }
